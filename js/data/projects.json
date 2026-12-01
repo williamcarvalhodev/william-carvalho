@@ -1,0 +1,73 @@
+[
+    {
+        "id": "altitude",
+        "title": "Altitude",
+        "category": "E-commerce / Outdoor",
+        "year": 2026,
+        "featured": true,
+        "description": "A premium outdoor commerce experience built around exploration, performance and visual storytelling.",
+        "thumbnail": "images/projects-images/project1.avif",
+        "cover": "images/projects-images/project1.avif",
+        "liveUrl": null,
+        "role": "Front-end Developer",
+        "services": [
+            "Development",
+            "UI Implementation"
+        ],
+        "stack": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "overview": [
+            "Altitude is an outdoor e-commerce website that combines visual storytelling with an intuitive shopping experience.",
+            "The project focuses on responsive design, usability, performance and a strong visual identity."
+        ],
+        "challenge": [
+            "Create a premium e-commerce experience that combines compelling imagery with a clear shopping journey."
+        ],
+        "solution": [
+            "A responsive website built around strong imagery, clear navigation and a simplified product experience."
+        ],
+        "gallery": [],
+        "results": []
+    },
+    {
+        "id": "forma",
+        "title": "Forma",
+        "category": "E-commerce / Furniture",
+        "year": 2026,
+        "featured": true,
+        "description": "A refined furniture shopping experience focused on calm layouts, tactile visuals and effortless discovery.",
+        "thumbnail": "images/projects-images/project2.avif",
+        "cover": "images/projects-images/project2.avif",
+        "liveUrl": null,
+        "role": "",
+        "services": [],
+        "stack": [],
+        "overview": [],
+        "challenge": [],
+        "solution": [],
+        "gallery": [],
+        "results": []
+    },
+    {
+        "id": "habitus",
+        "title": "Habitus",
+        "category": "Web App / Productivity",
+        "year": 2026,
+        "featured": true,
+        "description": "A productivity platform designed to help users build better routines, track habits and stay focused.",
+        "thumbnail": "images/projects-images/project3.avif",
+        "cover": "images/projects-images/project3.avif",
+        "liveUrl": null,
+        "role": "",
+        "services": [],
+        "stack": [],
+        "overview": [],
+        "challenge": [],
+        "solution": [],
+        "gallery": [],
+        "results": []
+    }
+]
