@@ -6,8 +6,8 @@
         "year": 2025,
         "featured": true,
         "description": "A modern clinic website combining an elegant treatment catalogue with intuitive navigation and consultation access.",
-        "thumbnail": "images/projects-images/mbglow-aesthetic-clinic/thumbnail.webp",
-        "cover": "images/projects-images/mbglow-aesthetic-clinic/cover.webp",
+        "thumbnail": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic-hero.avif",
+        "cover": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic-hero.avif",
         "liveUrl": "https://mbglowclinic.com/",
         "role": "Web Developer",
         "services": [
@@ -33,7 +33,20 @@
         "solution": [
             "A responsive WordPress website combines structured treatment content, filtering, reviews and booking integration."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
