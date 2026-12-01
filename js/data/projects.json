@@ -1,73 +1,1050 @@
 [
     {
-        "id": "altitude",
-        "title": "Altitude",
-        "category": "E-commerce / Outdoor",
-        "year": 2026,
+        "id": "mbglow-aesthetic-clinic",
+        "title": "MBGlow Aesthetic Clinic",
+        "category": "Business Website / Aesthetics",
+        "year": 2025,
         "featured": true,
-        "description": "A premium outdoor commerce experience built around exploration, performance and visual storytelling.",
-        "thumbnail": "images/projects-images/project1.avif",
-        "cover": "images/projects-images/project1.avif",
-        "liveUrl": null,
-        "role": "Front-end Developer",
+        "description": "A modern clinic website combining an elegant treatment catalogue with intuitive navigation and consultation access.",
+        "thumbnail": "images/projects-images/mbglow-aesthetic-clinic/thumbnail.webp",
+        "cover": "images/projects-images/mbglow-aesthetic-clinic/cover.webp",
+        "liveUrl": "https://mbglowclinic.com/",
+        "role": "Web Developer",
         "services": [
-            "Development",
-            "UI Implementation"
+            "Website Development",
+            "Treatment Catalogue",
+            "Booking Integration"
         ],
         "stack": [
-            "HTML",
-            "CSS",
-            "JavaScript"
+            "WordPress",
+            "Elementor",
+            "Phorest",
+            "Booking System",
+            "Google Reviews",
+            "Advanced Custom Fields",
+            "AJAX Filters"
         ],
         "overview": [
-            "Altitude is an outdoor e-commerce website that combines visual storytelling with an intuitive shopping experience.",
-            "The project focuses on responsive design, usability, performance and a strong visual identity."
+            "The clinic needed a professional online presence that communicates its advanced skin and beauty treatments clearly."
         ],
         "challenge": [
-            "Create a premium e-commerce experience that combines compelling imagery with a clear shopping journey."
+            "Present a varied range of treatments while maintaining a refined brand identity and making consultation access straightforward."
         ],
         "solution": [
-            "A responsive website built around strong imagery, clear navigation and a simplified product experience."
+            "A responsive WordPress website combines structured treatment content, filtering, reviews and booking integration."
         ],
         "gallery": [],
-        "results": []
+        "results": [
+            {
+                "value": "Online",
+                "label": "Booking"
+            },
+            {
+                "value": "AJAX",
+                "label": "Treatment filters"
+            },
+            {
+                "value": "Responsive",
+                "label": "Website layout"
+            }
+        ],
+        "client": "Renata",
+        "location": "Dublin, Ireland",
+        "completedDate": "2025-12-30",
+        "sourceUrl": "https://williamcarvalhodev.com/project/mbglow-aesthetic-clinic/"
     },
     {
-        "id": "forma",
-        "title": "Forma",
-        "category": "E-commerce / Furniture",
-        "year": 2026,
+        "id": "lanzone-aesthetic-clinic",
+        "title": "Lanzone Aesthetic Clinic",
+        "category": "Business Website / Aesthetics",
+        "year": 2025,
         "featured": true,
-        "description": "A refined furniture shopping experience focused on calm layouts, tactile visuals and effortless discovery.",
-        "thumbnail": "images/projects-images/project2.avif",
-        "cover": "images/projects-images/project2.avif",
-        "liveUrl": null,
-        "role": "",
-        "services": [],
-        "stack": [],
-        "overview": [],
-        "challenge": [],
-        "solution": [],
+        "description": "An elegant clinic website focused on clear service information, trust and convenient appointment access.",
+        "thumbnail": "images/projects-images/lanzone-aesthetic-clinic/thumbnail.webp",
+        "cover": "images/projects-images/lanzone-aesthetic-clinic/cover.webp",
+        "liveUrl": "https://lanzoneclinic.com",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Service Presentation",
+            "Booking Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "Fresha",
+            "Booking System"
+        ],
+        "overview": [
+            "The project created a digital presence for a health and wellness clinic, communicating its services in a sophisticated visual style."
+        ],
+        "challenge": [
+            "Balance a professional presentation with simple navigation and easy access to appointments across devices."
+        ],
+        "solution": [
+            "A clean, responsive website presents services clearly and connects visitors with the Fresha booking system."
+        ],
         "gallery": [],
-        "results": []
+        "results": [
+            {
+                "value": "Online",
+                "label": "Appointment access"
+            },
+            {
+                "value": "Responsive",
+                "label": "Website layout"
+            }
+        ],
+        "client": "Rafael",
+        "location": "Dublin, Ireland",
+        "completedDate": "2025-10-19",
+        "sourceUrl": "https://williamcarvalhodev.com/project/lanzone-aesthetic-clinic/"
     },
     {
-        "id": "habitus",
-        "title": "Habitus",
-        "category": "Web App / Productivity",
-        "year": 2026,
+        "id": "happy-hour-foods",
+        "title": "Happy Hour Foods",
+        "category": "Business Website / Food",
+        "year": 2025,
         "featured": true,
-        "description": "A productivity platform designed to help users build better routines, track habits and stay focused.",
-        "thumbnail": "images/projects-images/project3.avif",
-        "cover": "images/projects-images/project3.avif",
-        "liveUrl": null,
-        "role": "",
-        "services": [],
-        "stack": [],
-        "overview": [],
-        "challenge": [],
-        "solution": [],
+        "description": "A vibrant food brand website combining product discovery with a responsive and intuitive digital experience.",
+        "thumbnail": "images/projects-images/happy-hour-foods/thumbnail.webp",
+        "cover": "images/projects-images/happy-hour-foods/cover.webp",
+        "liveUrl": "https://happyhourfoods.ie",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "E-commerce Integration",
+            "Product Presentation"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The website was created to strengthen the brand online and highlight its products through an interface aligned with its visual identity."
+        ],
+        "challenge": [
+            "Translate the brand’s distinctive personality into a functional experience that makes products easy to discover."
+        ],
+        "solution": [
+            "A modern WordPress and WooCommerce implementation brings product presentation and responsive navigation together."
+        ],
         "gallery": [],
-        "results": []
+        "results": [
+            {
+                "value": "WooCommerce",
+                "label": "Commerce integration"
+            },
+            {
+                "value": "Responsive",
+                "label": "Website layout"
+            }
+        ],
+        "client": "Angelica",
+        "location": "Dublin, Ireland",
+        "completedDate": "2025-09-16",
+        "sourceUrl": "https://williamcarvalhodev.com/project/happy-hour-foods/"
+    },
+    {
+        "id": "lt-beleza-beauty",
+        "title": "LT Beleza Beauty",
+        "category": "E-commerce / Beauty",
+        "year": 2025,
+        "featured": false,
+        "description": "A customized beauty store with smart product discovery, streamlined checkout and integrated digital payments.",
+        "thumbnail": "images/projects-images/lt-beleza-beauty/thumbnail.webp",
+        "cover": "images/projects-images/lt-beleza-beauty/cover.webp",
+        "liveUrl": "https://ltbelezabeauty.com/",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Product Filtering",
+            "Payment Integration",
+            "SEO and Performance Optimization"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor Pro",
+            "Stripe"
+        ],
+        "overview": [
+            "The online store was developed around the brand’s palette, typography and visual identity, with a complete customer shopping journey."
+        ],
+        "challenge": [
+            "Build a cohesive store that makes browsing, filtering and purchasing products convenient on different devices."
+        ],
+        "solution": [
+            "The solution includes category, price and promotion filters, cart and checkout, Stripe payments, inventory management and email marketing integration."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "3",
+                "label": "Payment methods: cards, Apple Pay, Google Pay"
+            },
+            {
+                "value": "Smart",
+                "label": "Product filters"
+            },
+            {
+                "value": "Integrated",
+                "label": "Order management"
+            }
+        ],
+        "client": "Thaisa",
+        "location": "Gort, Ireland",
+        "completedDate": "2025-07-23",
+        "sourceUrl": "https://williamcarvalhodev.com/project/lt-beleza-beauty/"
+    },
+    {
+        "id": "driving-with-elines",
+        "title": "Driving with Elines",
+        "category": "Business Website / Driving Instruction",
+        "year": 2025,
+        "featured": false,
+        "description": "A driving instructor website that combines online scheduling, payments and calendar synchronization.",
+        "thumbnail": "images/projects-images/driving-with-elines/thumbnail.webp",
+        "cover": "images/projects-images/driving-with-elines/cover.webp",
+        "liveUrl": "https://drivingwithelines.ie/",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Booking Integration",
+            "Payment Integration",
+            "Calendar Synchronization"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "Booking System",
+            "Stripe",
+            "Google Calendar",
+            "Google Meet"
+        ],
+        "overview": [
+            "Developed in collaboration with a designer, the platform provides a professional online presence and supports the instructor’s day-to-day appointment management."
+        ],
+        "challenge": [
+            "Reduce the manual coordination involved in scheduling lessons and collecting payments while preserving an intuitive experience."
+        ],
+        "solution": [
+            "The responsive website integrates online booking, Stripe payments and Google Calendar synchronization."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Lesson booking"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payments"
+            },
+            {
+                "value": "Synced",
+                "label": "Google Calendar"
+            }
+        ],
+        "client": "Elines Fernandes",
+        "location": "Dublin, Ireland",
+        "completedDate": "2025-06-24",
+        "sourceUrl": "https://williamcarvalhodev.com/project/driving-with-elines/"
+    },
+    {
+        "id": "andrea-cruzs-dogs",
+        "title": "Andrea Cruz’s Dogs",
+        "category": "Business Website / Professional Services",
+        "year": 2025,
+        "featured": false,
+        "description": "A welcoming professional website with integrated scheduling, payments and online session support.",
+        "thumbnail": "images/projects-images/andrea-cruzs-dogs/thumbnail.webp",
+        "cover": "images/projects-images/andrea-cruzs-dogs/cover.webp",
+        "liveUrl": "https://andreacruzpsy.com",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Booking Integration",
+            "Payment Integration",
+            "Calendar and Meeting Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "Booking System",
+            "Stripe",
+            "Google Calendar",
+            "Google Meet"
+        ],
+        "overview": [
+            "The website translates the client’s visual identity into an online presence that also supports everyday appointment management."
+        ],
+        "challenge": [
+            "Bring scheduling, payment and online sessions together in a cohesive and accessible experience."
+        ],
+        "solution": [
+            "A responsive WordPress website integrates booking, Stripe, Google Calendar and Google Meet."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Scheduling"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payments"
+            },
+            {
+                "value": "Google Meet",
+                "label": "Online sessions"
+            }
+        ],
+        "client": "Andrea Cruz",
+        "location": "Dublin, Ireland",
+        "completedDate": "2025-05-17",
+        "sourceUrl": "https://williamcarvalhodev.com/project/andrea-cruz-psy/"
+    },
+    {
+        "id": "belissima-clinic-dublin",
+        "title": "Belíssima Clinic, Dublin",
+        "category": "Business Website / Beauty & Wellness",
+        "year": 2024,
+        "featured": false,
+        "description": "A beauty clinic website designed around accessible service information and convenient online appointments.",
+        "thumbnail": "images/projects-images/belissima-clinic-dublin/thumbnail.webp",
+        "cover": "images/projects-images/belissima-clinic-dublin/cover.webp",
+        "liveUrl": "https://belissimaclinic.com",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Booking Integration",
+            "Payment Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "Booking System",
+            "PayPal"
+        ],
+        "overview": [
+            "The project provides a professional digital presence for a Dublin beauty clinic, with an emphasis on clear information and customer convenience."
+        ],
+        "challenge": [
+            "Make the clinic’s services accessible across devices while reducing friction in the appointment process."
+        ],
+        "solution": [
+            "A responsive WordPress website integrates online booking and PayPal payments alongside intuitive service navigation."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Appointment booking"
+            },
+            {
+                "value": "PayPal",
+                "label": "Payment integration"
+            },
+            {
+                "value": "Responsive",
+                "label": "Website layout"
+            }
+        ],
+        "client": "Andrea",
+        "location": "Dublin, Ireland",
+        "completedDate": "2024-11-20",
+        "sourceUrl": "https://williamcarvalhodev.com/project/belissima-clinic-dublin/"
+    },
+    {
+        "id": "vivere-concept",
+        "title": "Vivere Concept",
+        "category": "Business Website / Beauty & Retail",
+        "year": 2024,
+        "featured": false,
+        "description": "A salon website combining professional service presentation, online retail and mentorship offerings.",
+        "thumbnail": "images/projects-images/vivere-concept/thumbnail.webp",
+        "cover": "images/projects-images/vivere-concept/cover.webp",
+        "liveUrl": "https://vivereconcept.com",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "E-commerce Integration",
+            "Service and Course Presentation"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The website expands the salon’s digital presence by presenting its beauty services, products and an exclusive mentorship course."
+        ],
+        "challenge": [
+            "Unify different business offerings in a single, easy-to-navigate digital experience."
+        ],
+        "solution": [
+            "A responsive WordPress and WooCommerce website brings service information, product sales and mentorship content together."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Product sales"
+            },
+            {
+                "value": "Dedicated",
+                "label": "Mentorship offering"
+            },
+            {
+                "value": "Responsive",
+                "label": "Website layout"
+            }
+        ],
+        "client": "Junior",
+        "location": "Dublin, Ireland",
+        "completedDate": "2024-08-31",
+        "sourceUrl": "https://williamcarvalhodev.com/project/vivere-extensions/"
+    },
+    {
+        "id": "the-dream-clean",
+        "title": "The Dream Clean",
+        "category": "Business Website / Cleaning Services",
+        "year": 2024,
+        "featured": false,
+        "description": "A professional cleaning company website focused on communicating services and strengthening its online presence.",
+        "thumbnail": "images/projects-images/the-dream-clean/thumbnail.webp",
+        "cover": "images/projects-images/the-dream-clean/cover.webp",
+        "liveUrl": "https://thedreamclean.ie/",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Service Presentation"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor Pro"
+        ],
+        "overview": [
+            "Developed for a Dublin cleaning company, the website presents its work through an attractive and intuitive digital interface."
+        ],
+        "challenge": [
+            "Give the company a professional online presence that makes its services easy to understand."
+        ],
+        "solution": [
+            "A WordPress website with clear service content and intuitive navigation presents the business to prospective customers."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Digital",
+                "label": "Service showcase"
+            },
+            {
+                "value": "WordPress",
+                "label": "Content management"
+            }
+        ],
+        "client": "Fabiana",
+        "location": "Dublin, Ireland",
+        "completedDate": "2024-05-22",
+        "sourceUrl": "https://williamcarvalhodev.com/project/the-dream-clean/"
+    },
+    {
+        "id": "easy-management",
+        "title": "Easy Management",
+        "category": "Landing Page / Business Software",
+        "year": 2024,
+        "featured": false,
+        "description": "A lead-focused landing page introducing integrated management software for micro and small businesses.",
+        "thumbnail": "images/projects-images/easy-management/thumbnail.webp",
+        "cover": "images/projects-images/easy-management/cover.webp",
+        "liveUrl": "https://gestaofacil.info/",
+        "role": "Web Developer",
+        "services": [
+            "Landing Page Development",
+            "Lead Generation",
+            "Product Presentation"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor"
+        ],
+        "overview": [
+            "The landing page was developed to increase the visibility of business management products and support lead generation."
+        ],
+        "challenge": [
+            "Communicate the value of an integrated management system in a concise and intuitive experience."
+        ],
+        "solution": [
+            "A WordPress landing page presents the software and its value proposition with a focus on prospective customer interest."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Lead-focused",
+                "label": "Landing page"
+            },
+            {
+                "value": "Digital",
+                "label": "Product presentation"
+            }
+        ],
+        "client": "Wellington",
+        "location": "Mato Grosso do Sul, Brazil",
+        "completedDate": "2024-05-09",
+        "sourceUrl": "https://williamcarvalhodev.com/project/gestao-facil/"
+    },
+    {
+        "id": "crushing-jewelry",
+        "title": "Crushing Jewelry",
+        "category": "E-commerce / Jewelry",
+        "year": 2024,
+        "featured": false,
+        "description": "An online jewelry store reflecting the brand’s visual identity and supporting convenient digital purchases.",
+        "thumbnail": "images/projects-images/crushing-jewelry/thumbnail.webp",
+        "cover": "images/projects-images/crushing-jewelry/cover.webp",
+        "liveUrl": "https://crushingjewelry.com",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Product Presentation",
+            "Payment and Delivery Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The project extends a jewelry store in Fátima into e-commerce, presenting its distinctive and personalized products online."
+        ],
+        "challenge": [
+            "Preserve the brand’s character while creating a clear online shopping and delivery experience."
+        ],
+        "solution": [
+            "A WordPress and WooCommerce store combines product presentation, online payments and delivery options."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Shopping"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payment and delivery options"
+            }
+        ],
+        "client": "Daniel",
+        "location": "Fátima, Portugal",
+        "completedDate": "2024-03-22",
+        "sourceUrl": "https://williamcarvalhodev.com/project/crushing-jewelry/"
+    },
+    {
+        "id": "base-nutrition",
+        "title": "Base Nutrition",
+        "category": "E-commerce / Nutrition",
+        "year": 2024,
+        "featured": false,
+        "description": "A nutritional supplements store offering online product discovery, purchasing and delivery options.",
+        "thumbnail": "images/projects-images/base-nutrition/thumbnail.webp",
+        "cover": "images/projects-images/base-nutrition/cover.webp",
+        "liveUrl": "https://basenutrition.pt",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Product Presentation",
+            "Payment and Delivery Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The website was created to expand the supplement retailer’s digital reach while reflecting its established visual identity."
+        ],
+        "challenge": [
+            "Translate the physical retail experience into an intuitive online shopping platform."
+        ],
+        "solution": [
+            "A WordPress and WooCommerce implementation presents the product range and supports online purchasing, payment and delivery."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Shopping"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payment and delivery options"
+            }
+        ],
+        "client": "Daniel",
+        "location": "Fátima, Portugal",
+        "completedDate": "2024-03-14",
+        "sourceUrl": "https://williamcarvalhodev.com/project/base-nutrition/"
+    },
+    {
+        "id": "don-king-barbershop",
+        "title": "Don King Barbershop",
+        "category": "Business Website / Barbershop",
+        "year": 2021,
+        "featured": false,
+        "description": "A modern barbershop website with online appointment scheduling.",
+        "thumbnail": "images/projects-images/don-king-barbershop/thumbnail.webp",
+        "cover": "images/projects-images/don-king-barbershop/cover.webp",
+        "liveUrl": "https://www.donkingbarbershoop.com",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Booking Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "Booking System"
+        ],
+        "overview": [
+            "The project was developed to simplify service scheduling for customers and support the barbershop’s appointment management."
+        ],
+        "challenge": [
+            "Replace manual appointment coordination with a more convenient digital scheduling experience."
+        ],
+        "solution": [
+            "A WordPress website integrates an online booking system in a modern and functional interface."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Appointment booking"
+            },
+            {
+                "value": "Digital",
+                "label": "Scheduling"
+            }
+        ],
+        "client": "Vitinho",
+        "location": "Dublin, Ireland",
+        "completedDate": "2021-12-14",
+        "sourceUrl": "https://williamcarvalhodev.com/project/don-king-barbershop/"
+    },
+    {
+        "id": "instituto-renovar",
+        "title": "Instituto Renovar",
+        "category": "Business Website / Beauty & Wellness",
+        "year": 2022,
+        "featured": false,
+        "description": "A salon website presenting beauty services and offering convenient online booking.",
+        "thumbnail": "images/projects-images/instituto-renovar/thumbnail.webp",
+        "cover": "images/projects-images/instituto-renovar/cover.webp",
+        "liveUrl": "https://institutorenovar.es",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Booking Integration",
+            "Service Presentation"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor Pro",
+            "Booking System"
+        ],
+        "overview": [
+            "The website expands the salon’s brand online and reflects its professional visual identity."
+        ],
+        "challenge": [
+            "Present the salon’s services while making appointment scheduling straightforward for customers."
+        ],
+        "solution": [
+            "A WordPress website combines clear service presentation, intuitive navigation and integrated booking."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Appointment booking"
+            },
+            {
+                "value": "Digital",
+                "label": "Service showcase"
+            }
+        ],
+        "client": "Juliana",
+        "location": "Barcelona, Spain",
+        "completedDate": "2022-06-23",
+        "sourceUrl": "https://williamcarvalhodev.com/project/instituto-renovar/"
+    },
+    {
+        "id": "dbm-contact-center",
+        "title": "DBM Contact Center",
+        "category": "Business Website / Technology",
+        "year": 2023,
+        "featured": false,
+        "description": "A corporate website communicating technology and online support services through a modern digital presence.",
+        "thumbnail": "images/projects-images/dbm-contact-center/thumbnail.webp",
+        "cover": "images/projects-images/dbm-contact-center/cover.webp",
+        "liveUrl": "https://dbm.com.br",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Corporate Service Presentation"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor Pro"
+        ],
+        "overview": [
+            "The project presents an established technology company’s services through a website aligned with its corporate identity."
+        ],
+        "challenge": [
+            "Communicate complex service offerings while maintaining a professional and intuitive experience."
+        ],
+        "solution": [
+            "A WordPress website organizes corporate service information and provides clear navigation."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Digital",
+                "label": "Corporate service showcase"
+            },
+            {
+                "value": "WordPress",
+                "label": "Content management"
+            }
+        ],
+        "client": "Thaisa",
+        "location": "Curitiba, Brazil",
+        "completedDate": "2023-06-04",
+        "sourceUrl": "https://williamcarvalhodev.com/project/dbm-contact-center/"
+    },
+    {
+        "id": "fatima-rosary",
+        "title": "Fátima Rosary",
+        "category": "E-commerce / Religious Products",
+        "year": 2024,
+        "featured": false,
+        "description": "An online store for religious products with a brand-aligned shopping experience.",
+        "thumbnail": "images/projects-images/fatima-rosary/thumbnail.webp",
+        "cover": "images/projects-images/fatima-rosary/cover.webp",
+        "liveUrl": "https://fatimarosary.com",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Product Presentation",
+            "Payment and Delivery Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The website extends the retailer’s presence online and highlights the unique character of its products."
+        ],
+        "challenge": [
+            "Preserve the store’s visual identity while making online shopping, payments and delivery accessible."
+        ],
+        "solution": [
+            "A WordPress and WooCommerce store presents the product catalogue and supports digital purchasing and delivery."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Shopping"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payment and delivery options"
+            }
+        ],
+        "client": "Daniel",
+        "location": "Fátima, Portugal",
+        "completedDate": "2024-03-16",
+        "sourceUrl": "https://williamcarvalhodev.com/project/fatima-rosary/"
+    },
+    {
+        "id": "mariana-masvidal",
+        "title": "Mariana Masvidal",
+        "category": "E-commerce / Handmade Products",
+        "year": 2024,
+        "featured": false,
+        "description": "An online store showcasing distinctive handmade products and supporting digital purchases.",
+        "thumbnail": "images/projects-images/mariana-masvidal/thumbnail.webp",
+        "cover": "images/projects-images/mariana-masvidal/cover.webp",
+        "liveUrl": "https://marianamasvidal.com",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Product Presentation",
+            "Payment and Delivery Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The project gives the handmade product brand an online storefront that reflects its authenticity and originality."
+        ],
+        "challenge": [
+            "Communicate the character of handmade products while creating an intuitive purchase experience."
+        ],
+        "solution": [
+            "A WordPress and WooCommerce store combines brand-led product presentation with payment and delivery options."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Shopping"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payment and delivery options"
+            }
+        ],
+        "client": "Mariana",
+        "location": "Porto, Portugal",
+        "completedDate": "2024-01-21",
+        "sourceUrl": "https://williamcarvalhodev.com/project/mariana-masvidal/"
+    },
+    {
+        "id": "wagasa-sushi-bar",
+        "title": "Wagasa Sushi Bar",
+        "category": "Business Website / Restaurant E-commerce",
+        "year": 2023,
+        "featured": false,
+        "description": "A sushi restaurant website combining brand presentation, online ordering and reservation access.",
+        "thumbnail": "images/projects-images/wagasa-sushi-bar/thumbnail.webp",
+        "cover": "images/projects-images/wagasa-sushi-bar/cover.webp",
+        "liveUrl": "https://wagasasushibar.com",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Online Ordering",
+            "Reservation and Delivery Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor Pro",
+            "Delivery System"
+        ],
+        "overview": [
+            "The project brings the restaurant’s visual identity and food offerings into an online experience designed for customer convenience."
+        ],
+        "challenge": [
+            "Create a restaurant website that supports ordering and reservations while communicating the quality and character of the brand."
+        ],
+        "solution": [
+            "A WordPress and WooCommerce implementation integrates online ordering and delivery functionality alongside reservation access."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Food ordering"
+            },
+            {
+                "value": "Online",
+                "label": "Reservation access"
+            },
+            {
+                "value": "Integrated",
+                "label": "Delivery system"
+            }
+        ],
+        "client": "Debora",
+        "location": "Seixal, Portugal",
+        "completedDate": "2023-03-20",
+        "sourceUrl": "https://williamcarvalhodev.com/project/wagasa-sushi-bar/"
+    },
+    {
+        "id": "focalizar-institute",
+        "title": "Focalizar Institute",
+        "category": "Business Website / Nonprofit",
+        "year": 2022,
+        "featured": false,
+        "description": "An institutional nonprofit website presenting its mission and online mentoring services.",
+        "thumbnail": "images/projects-images/focalizar-institute/thumbnail.webp",
+        "cover": "images/projects-images/focalizar-institute/cover.webp",
+        "liveUrl": "http://institutofocalizar.com",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Institutional Content",
+            "Mentoring Service Presentation"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor"
+        ],
+        "overview": [
+            "The website was created to communicate the organization’s purpose of supporting women in finding direction and pursuing their goals."
+        ],
+        "challenge": [
+            "Present the nonprofit’s mission and mentoring services in an approachable and intuitive digital experience."
+        ],
+        "solution": [
+            "A WordPress website combines institutional content with information and access to online mentoring services."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Mentoring access"
+            },
+            {
+                "value": "Digital",
+                "label": "Institutional presence"
+            }
+        ],
+        "client": "Ariane",
+        "location": "Porto, Portugal",
+        "completedDate": "2022-03-19",
+        "sourceUrl": "https://williamcarvalhodev.com/project/instituto-focalizar/"
+    },
+    {
+        "id": "love-at-your-door",
+        "title": "Love at Your Door",
+        "category": "E-commerce / Personalized Products",
+        "year": 2022,
+        "featured": false,
+        "description": "A personalized product store bringing its distinctive brand and custom offerings into an online shopping experience.",
+        "thumbnail": "images/projects-images/love-at-your-door/thumbnail.webp",
+        "cover": "images/projects-images/love-at-your-door/cover.webp",
+        "liveUrl": "https://oamornasuaporta.com",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Product Presentation",
+            "Payment and Delivery Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The website extends the store’s brand online and presents its exclusive and customized products."
+        ],
+        "challenge": [
+            "Express the brand’s personality while making the purchasing process intuitive and convenient."
+        ],
+        "solution": [
+            "A WordPress and WooCommerce store presents products and supports online purchasing, payment and delivery."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Shopping"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payment and delivery options"
+            }
+        ],
+        "client": "Rute",
+        "location": "Porto Alegre, Brazil",
+        "completedDate": "2022-09-18",
+        "sourceUrl": "https://williamcarvalhodev.com/project/o-amor-na-sua-porta/"
+    },
+    {
+        "id": "ninek-barbershop",
+        "title": "NINEK Barbershop",
+        "category": "Business Website / Barbershop",
+        "year": 2023,
+        "featured": false,
+        "description": "A barbershop website offering a modern interface and convenient online scheduling.",
+        "thumbnail": "images/projects-images/ninek-barbershop/thumbnail.webp",
+        "cover": "images/projects-images/ninek-barbershop/cover.webp",
+        "liveUrl": "https://ninekbarbershop.com",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Booking Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "Booking System"
+        ],
+        "overview": [
+            "The project was developed to make service appointments more convenient for clients and the barbershop."
+        ],
+        "challenge": [
+            "Simplify the scheduling process while presenting the business in a professional and accessible way."
+        ],
+        "solution": [
+            "A WordPress website integrates an online booking system with intuitive navigation."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Appointment booking"
+            },
+            {
+                "value": "Digital",
+                "label": "Scheduling"
+            }
+        ],
+        "client": "Yan Zambi",
+        "location": "Dublin, Ireland",
+        "completedDate": "2023-03-17",
+        "sourceUrl": "https://williamcarvalhodev.com/project/ninek-barbershop/"
+    },
+    {
+        "id": "with-an-accent",
+        "title": "With an Accent",
+        "category": "E-commerce / Second-hand Retail",
+        "year": 2022,
+        "featured": false,
+        "description": "A second-hand retail website promoting product reuse through a convenient online shopping experience.",
+        "thumbnail": "images/projects-images/with-an-accent/thumbnail.webp",
+        "cover": "images/projects-images/with-an-accent/cover.webp",
+        "liveUrl": "https://comsotaque.com",
+        "role": "Web Developer",
+        "services": [
+            "E-commerce Development",
+            "Product Presentation",
+            "Payment and Delivery Integration"
+        ],
+        "stack": [
+            "WordPress",
+            "WooCommerce",
+            "Elementor"
+        ],
+        "overview": [
+            "The website expands the store’s digital presence and supports its focus on reuse and second-hand products."
+        ],
+        "challenge": [
+            "Communicate the value of product reuse while making browsing and purchasing items straightforward."
+        ],
+        "solution": [
+            "A WordPress and WooCommerce store reflects the brand’s visual identity and supports online payments and delivery."
+        ],
+        "gallery": [],
+        "results": [
+            {
+                "value": "Online",
+                "label": "Shopping"
+            },
+            {
+                "value": "Integrated",
+                "label": "Payment and delivery options"
+            }
+        ],
+        "client": "Mariana & Caio",
+        "location": "Porto, Portugal",
+        "completedDate": "2022-08-26",
+        "sourceUrl": "https://williamcarvalhodev.com/project/com-sotaque/"
     }
 ]

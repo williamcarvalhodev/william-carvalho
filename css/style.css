@@ -1,7 +1,6 @@
 @font-face {
   font-family: "Lovelo Black";
-  src: url("https://st0.dancf.com/csc/13/fonts/0/20170301-163814-2.woff")
-    format("woff");
+  src: url("https://st0.dancf.com/csc/13/fonts/0/20170301-163814-2.woff") format("woff");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -307,7 +306,7 @@ body {
   text-transform: uppercase;
 }
 
-.hero-image-caption > span {
+.hero-image-caption>span {
   color: var(--color-accent);
 
   font-family: var(--font-lekton);
@@ -458,7 +457,7 @@ body {
   gap: 20px;
 }
 
-.project-info > div {
+.project-info>div {
   min-width: 0;
 }
 
@@ -527,8 +526,7 @@ body {
   margin-inline: auto;
   display: grid;
   grid-template-columns:
-    minmax(0, 1.1fr)
-    minmax(0, 0.9fr);
+    minmax(0, 1.1fr) minmax(0, 0.9fr);
   gap: 90px;
 }
 
@@ -842,7 +840,7 @@ body {
   z-index: 1;
 }
 
-.about-page-hero-deco-line ~ .hero-image {
+.about-page-hero-deco-line~.hero-image {
   position: relative;
   width: calc(100% - 90px);
   max-width: 620px;
@@ -1001,7 +999,7 @@ body {
   border-bottom: 1px solid rgba(23, 23, 23, 0.16);
 }
 
-.about-who-point > span {
+.about-who-point>span {
   color: var(--color-accent);
   font-family: var(--font-lekton);
   font-size: 15px;
@@ -1466,6 +1464,72 @@ body {
   transform: translateX(4px);
 }
 
+/* Projects Pagination */
+.projects-pagination {
+  width: 100%;
+  max-width: 1400px;
+  margin: 45px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.projects-pagination[hidden] {
+  display: none;
+}
+
+.projects-pagination-button {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(23, 23, 23, 0.16);
+  background: transparent;
+  color: var(--color-dark);
+  font-family: var(--font-lekton);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.projects-pagination-button:hover:not(:disabled),
+.projects-pagination-button.is-active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-dark);
+}
+
+.projects-pagination-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.projects-pagination-prev,
+.projects-pagination-next {
+  min-width: 100px;
+}
+
+.projects-pagination-info {
+  margin: 20px 0 0;
+  color: var(--color-gray);
+  font-family: var(--font-lekton);
+  font-size: 12px;
+  text-align: center;
+}
+
+#all-projects-grid {
+  scroll-margin-top: 30px;
+}
+
 /* Project Hero Single page*/
 .project-detail-hero {
   width: 100%;
@@ -1644,7 +1708,7 @@ body {
   line-height: 1.65;
 }
 
-.project-overview-content p + p {
+.project-overview-content p+p {
   margin-top: 16px;
 }
 
@@ -1708,7 +1772,7 @@ body {
   line-height: 1.65;
 }
 
-.project-story-block p + p {
+.project-story-block p+p {
   margin-top: 16px;
 }
 
@@ -2255,7 +2319,7 @@ body {
   list-style: none;
 }
 
-.footer-navigation li + li {
+.footer-navigation li+li {
   margin-top: 10px;
 }
 
@@ -2344,6 +2408,7 @@ body {
 
 /* Laptop */
 @media (max-width: 1280px) {
+
   /* Header */
   .header-container {
     padding: 40px 50px;
@@ -2433,7 +2498,7 @@ body {
     padding: 90px 50px;
   }
 
-  .about-page-hero-deco-line ~ .hero-image {
+  .about-page-hero-deco-line~.hero-image {
     max-width: 380px;
   }
 
@@ -2626,6 +2691,7 @@ body {
 
 /* Tablet */
 @media (max-width: 1024px) {
+
   /* Header */
   .header-container {
     padding: 35px 50px;
@@ -2704,7 +2770,7 @@ body {
   }
 
   .hero-image-caption p,
-  .hero-image-caption > span {
+  .hero-image-caption>span {
     font-size: 11px;
   }
 
@@ -3248,6 +3314,17 @@ body {
     font-size: 13px;
   }
 
+  .projects-pagination {
+    margin-top: 35px;
+    gap: 10px;
+  }
+
+  .projects-pagination-button {
+    min-width: 40px;
+    height: 40px;
+    font-size: 12px;
+  }
+
   /* Project Hero Single page*/
   .project-detail-hero {
     padding: 60px 50px;
@@ -3409,7 +3486,7 @@ body {
     text-align: left;
   }
 
-  .footer-navigation li + li {
+  .footer-navigation li+li {
     margin-top: 8px;
   }
 
@@ -3538,6 +3615,7 @@ body {
 
 /* Mobile */
 @media (max-width: 768px) {
+
   /* Header */
   .header-container {
     position: relative;
@@ -3910,7 +3988,7 @@ body {
   }
 
   /* About hero section */
-  .about-page-hero-deco-line ~ .hero-image {
+  .about-page-hero-deco-line~.hero-image {
     position: relative;
     width: calc(100% - 90px);
     max-width: 620px;
@@ -4077,6 +4155,22 @@ body {
 
   .project-showcase-link {
     font-size: 13px;
+  }
+
+  .projects-pagination {
+    margin-top: 30px;
+    gap: 8px;
+  }
+
+  .projects-pagination-button {
+    min-width: 36px;
+    height: 36px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .projects-pagination-info {
+    font-size: 11px;
   }
 
   /* Project Detail */
@@ -4463,6 +4557,7 @@ body {
 
 /* Small Mobile */
 @media (max-width: 460px) {
+
   /* Header */
   .header-container {
     min-height: 76px;
@@ -4535,7 +4630,7 @@ body {
   }
 
   .hero-image-caption p,
-  .hero-image-caption > span {
+  .hero-image-caption>span {
     font-size: 10px;
   }
 
@@ -4772,6 +4867,22 @@ body {
 
   .project-showcase-link {
     font-size: 13px;
+  }
+
+  .projects-pagination {
+    gap: 6px;
+  }
+
+  .projects-pagination-button {
+    min-width: 32px;
+    height: 36px;
+    padding: 0 9px;
+    font-size: 10px;
+  }
+
+  .projects-pagination-prev,
+  .projects-pagination-next {
+    min-width: 60px;
   }
 
   /* Project Detail */
