@@ -145,6 +145,9 @@ function renderAllProjects(projects, page = 1) {
         image.src = project.thumbnail;
         image.alt = project.title;
         image.loading = "lazy";
+        image.tabIndex = 0;
+        image.setAttribute("role", "button");
+        image.setAttribute("aria-label", `Enlarge ${image.alt}`);
 
         meta[0].textContent =
             `[${String(globalIndex + 1).padStart(2, "0")}]`;
@@ -292,7 +295,6 @@ function renderProjectParagraphs(container, paragraphs) {
 }
 
 /* Render Project Navigation */
-
 function renderProjectNavigation(projects, projectIndex) {
     const navigation = document.querySelector(
         ".project-navigation"
@@ -434,7 +436,6 @@ function renderSingleProject(projects) {
         ).style.gridTemplateColumns = "1fr";
     }
 
-
     /* Challenge and Solution */
     const storySection = document.querySelector(
         ".project-story"
@@ -523,6 +524,85 @@ function renderSingleProject(projects) {
     renderProjectNavigation(projects, projectIndex);
     console.log("Single project rendered:", project.title);
 }
+
+/* Project Gallery Lighbox */
+function initProjectLightbox() {
+    const gallery = document.querySelector(".project-gallery-grid");
+    if (!gallery) return;
+
+    /* Create Lightbox */
+    const lightbox = document.createElement("dialog");
+    lightbox.className = "project-lightbox";
+    lightbox.setAttribute("aria-label", "Image preview");
+    lightbox.innerHTML = `
+        <button type="button"
+                class="project-lightbox-close"
+                aria-label="Close image">
+            &times;
+        </button>
+        <img class="project-lightbox-image" alt="">
+    `;
+
+    document.body.appendChild(lightbox);
+    const lightboxImage = lightbox.querySelector(
+        ".project-lightbox-image"
+    );
+    const closeButton = lightbox.querySelector(
+        ".project-lightbox-close"
+    );
+    let activeImage = null;
+
+    /* Open Lightbox */
+    function openLightbox(image) {
+        activeImage = image;
+        lightboxImage.src = image.currentSrc || image.src;
+        lightboxImage.alt = image.alt;
+        lightbox.showModal();
+    }
+
+    gallery.addEventListener("click", event => {
+        const image = event.target.closest(".project-gallery-item img");
+        if (!image) return;
+        openLightbox(image);
+    });
+
+    /* Keyboard Accessibility */
+    gallery.addEventListener("keydown", event => {
+        const image = event.target.closest(".project-gallery-item img");
+        if (!image) return;
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openLightbox(image);
+        }
+    });
+
+    /* Close Button */
+    closeButton.addEventListener("click", () => {
+        lightbox.close();
+    });
+
+    /* Close Outside Image */
+    lightbox.addEventListener("click", event => {
+        if (event.target === lightbox) {
+            lightbox.close();
+        }
+    });
+
+    /* Restore Focus */
+    lightbox.addEventListener("close", () => {
+        lightboxImage.removeAttribute("src");
+        activeImage?.focus({
+            preventScroll: true
+        });
+    });
+}
+
+/* Initialize Lightbox */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    initProjectLightbox
+);
 
 /* Initialize Projects */
 async function initProjects() {
