@@ -1,5 +1,85 @@
 [
     {
+        "id": "riversoft",
+        "title": "Riversoft",
+        "category": "Corporate / Technology / Landing Page",
+        "year": 2026,
+        "featured": false,
+        "description": "A modern multilingual corporate landing page designed to showcase enterprise integration, secure file transfer and data management solutions through a clear and engaging digital experience.",
+        "thumbnail": "images/projects-images/riversoft/riversoft.avif",
+        "cover": "images/projects-images/riversoft/riversoft.avif",
+        "liveUrl": "https://campanha.riversoft.com.br/",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Landing Page Development",
+            "Responsive Development",
+            "Multilingual Implementation",
+            "Custom Plugin Development",
+            "Performance Optimization"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Smart Translate"
+        ],
+        "overview": [
+            "Riversoft is a technology company specializing in secure file transfer, enterprise system integration and business process automation.",
+            "The project involved developing a modern corporate landing page that communicates complex technological solutions through a structured, accessible and user-friendly digital experience.",
+            "Developed in collaboration with the Ikinos design team, the website combines responsive layouts, multilingual functionality and strategically positioned calls to action to support business enquiries."
+        ],
+        "challenge": [
+            "Translate complex enterprise technology solutions into an intuitive and engaging website that communicates Riversoft's products and services clearly to potential clients.",
+            "Implement multilingual functionality across Portuguese, English and Spanish while preserving the original design, content structure and website performance.",
+            "Ensure a consistent browsing experience across desktop, tablet and mobile devices."
+        ],
+        "solution": [
+            "Developed a responsive WordPress landing page using Elementor and custom front-end functionality, faithfully implementing the visual identity provided by the design team.",
+            "Implemented Smart Translate, a custom multilingual solution that enables language switching while preserving the website's layout and content formatting.",
+            "Structured the product presentation, partner sections and contact journey to make enterprise solutions easier to explore.",
+            "Optimized the website's front-end functionality and addressed compatibility between the multilingual system and cookie consent functionality."
+        ],
+        "gallery": [
+            {
+                "src": "images/projects-images/riversoft/riversoft-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/riversoft/riversoft-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/riversoft/riversoft-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
+        "results": [
+            {
+                "value": "03",
+                "label": "Supported Languages"
+            },
+            {
+                "value": "06",
+                "label": "Solution Modules Presented"
+            },
+            {
+                "value": "100%",
+                "label": "Responsive Layout"
+            },
+            {
+                "value": "Custom",
+                "label": "Multilingual Solution"
+            }
+        ],
+        "client": "Riversoft",
+        "location": "Pouso Alegre, Brazil",
+        "completedDate": null,
+        "sourceUrl": "https://campanha.riversoft.com.br/"
+    },
+    {
         "id": "mbglow-aesthetic-clinic",
         "title": "MBGlow Aesthetic Clinic",
         "category": "Business Website / Aesthetics",
