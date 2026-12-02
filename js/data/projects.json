@@ -6,8 +6,8 @@
         "year": 2025,
         "featured": true,
         "description": "A modern clinic website combining an elegant treatment catalogue with intuitive navigation and consultation access.",
-        "thumbnail": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic-hero.avif",
-        "cover": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic-hero.avif",
+        "thumbnail": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic.avif",
+        "cover": "images/projects-images/mbglow-aesthetic-clinic/mbglow-aesthetic-clinic.avif",
         "liveUrl": "https://mbglowclinic.com/",
         "role": "Web Developer",
         "services": [
@@ -73,8 +73,8 @@
         "year": 2025,
         "featured": true,
         "description": "An elegant clinic website focused on clear service information, trust and convenient appointment access.",
-        "thumbnail": "images/projects-images/lanzone-aesthetic-clinic/thumbnail.webp",
-        "cover": "images/projects-images/lanzone-aesthetic-clinic/cover.webp",
+        "thumbnail": "images/projects-images/lanzone-aesthetic-clinic/lanzone-aesthetic-clinic.avif",
+        "cover": "images/projects-images/lanzone-aesthetic-clinic/lanzone-aesthetic-clinic.avif",
         "liveUrl": "https://lanzoneclinic.com",
         "role": "Web Developer",
         "services": [
@@ -97,7 +97,20 @@
         "solution": [
             "A clean, responsive website presents services clearly and connects visitors with the Fresha booking system."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/lanzone-aesthetic-clinic/lanzone-aesthetic-clinic-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/lanzone-aesthetic-clinic/lanzone-aesthetic-clinic-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/lanzone-aesthetic-clinic/lanzone-aesthetic-clinic-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -120,8 +133,8 @@
         "year": 2025,
         "featured": true,
         "description": "A vibrant food brand website combining product discovery with a responsive and intuitive digital experience.",
-        "thumbnail": "images/projects-images/happy-hour-foods/thumbnail.webp",
-        "cover": "images/projects-images/happy-hour-foods/cover.webp",
+        "thumbnail": "images/projects-images/happy-hour-foods/happy-hour-foods.avif",
+        "cover": "images/projects-images/happy-hour-foods/happy-hour-foods.avif",
         "liveUrl": "https://happyhourfoods.ie",
         "role": "Web Developer",
         "services": [
@@ -143,7 +156,20 @@
         "solution": [
             "A modern WordPress and WooCommerce implementation brings product presentation and responsive navigation together."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/happy-hour-foods/happy-hour-foods-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/happy-hour-foods/happy-hour-foods-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/happy-hour-foods/happy-hour-foods-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "WooCommerce",
@@ -166,8 +192,8 @@
         "year": 2025,
         "featured": false,
         "description": "A customized beauty store with smart product discovery, streamlined checkout and integrated digital payments.",
-        "thumbnail": "images/projects-images/lt-beleza-beauty/thumbnail.webp",
-        "cover": "images/projects-images/lt-beleza-beauty/cover.webp",
+        "thumbnail": "images/projects-images/lt-beleza-beauty/lt-beleza-beauty.avif",
+        "cover": "images/projects-images/lt-beleza-beauty/lt-beleza-beauty.avif",
         "liveUrl": "https://ltbelezabeauty.com/",
         "role": "Web Developer",
         "services": [
@@ -190,7 +216,20 @@
         "solution": [
             "The solution includes category, price and promotion filters, cart and checkout, Stripe payments, inventory management and email marketing integration."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/lt-beleza-beauty/lt-beleza-beauty-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/lt-beleza-beauty/lt-beleza-beauty-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/lt-beleza-beauty/lt-beleza-beauty-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "3",
@@ -217,8 +256,8 @@
         "year": 2025,
         "featured": false,
         "description": "A driving instructor website that combines online scheduling, payments and calendar synchronization.",
-        "thumbnail": "images/projects-images/driving-with-elines/thumbnail.webp",
-        "cover": "images/projects-images/driving-with-elines/cover.webp",
+        "thumbnail": "images/projects-images/driving-with-elines/driving-with-elines.avif",
+        "cover": "images/projects-images/driving-with-elines/driving-with-elines.avif",
         "liveUrl": "https://drivingwithelines.ie/",
         "role": "Web Developer",
         "services": [
@@ -244,7 +283,20 @@
         "solution": [
             "The responsive website integrates online booking, Stripe payments and Google Calendar synchronization."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/driving-with-elines/driving-with-elines-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/driving-with-elines/driving-with-elines-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/driving-with-elines/driving-with-elines-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -265,14 +317,14 @@
         "sourceUrl": "https://williamcarvalhodev.com/project/driving-with-elines/"
     },
     {
-        "id": "andrea-cruzs-dogs",
-        "title": "Andrea Cruz’s Dogs",
+        "id": "andrea-cruz-psy",
+        "title": "Andrea Cruz Psy",
         "category": "Business Website / Professional Services",
         "year": 2025,
         "featured": false,
         "description": "A welcoming professional website with integrated scheduling, payments and online session support.",
-        "thumbnail": "images/projects-images/andrea-cruzs-dogs/thumbnail.webp",
-        "cover": "images/projects-images/andrea-cruzs-dogs/cover.webp",
+        "thumbnail": "images/projects-images/andrea-cruz-psy/andrea-cruz-psy.avif",
+        "cover": "images/projects-images/andrea-cruz-psy/andrea-cruz-psy.avif",
         "liveUrl": "https://andreacruzpsy.com",
         "role": "Web Developer",
         "services": [
@@ -298,7 +350,20 @@
         "solution": [
             "A responsive WordPress website integrates booking, Stripe, Google Calendar and Google Meet."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/andrea-cruz-psy/andrea-cruz-psy-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/andrea-cruz-psy/andrea-cruz-psy-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/andrea-cruz-psy/andrea-cruz-psy-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -325,8 +390,8 @@
         "year": 2024,
         "featured": false,
         "description": "A beauty clinic website designed around accessible service information and convenient online appointments.",
-        "thumbnail": "images/projects-images/belissima-clinic-dublin/thumbnail.webp",
-        "cover": "images/projects-images/belissima-clinic-dublin/cover.webp",
+        "thumbnail": "images/projects-images/belissima-clinic-dublin/belissima-clinic-dublin.avif",
+        "cover": "images/projects-images/belissima-clinic-dublin/belissima-clinic-dublin.avif",
         "liveUrl": "https://belissimaclinic.com",
         "role": "Web Developer",
         "services": [
@@ -349,7 +414,20 @@
         "solution": [
             "A responsive WordPress website integrates online booking and PayPal payments alongside intuitive service navigation."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/belissima-clinic-dublin/belissima-clinic-dublin-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/belissima-clinic-dublin/belissima-clinic-dublin-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/belissima-clinic-dublin/belissima-clinic-dublin-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
