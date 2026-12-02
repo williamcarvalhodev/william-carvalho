@@ -454,8 +454,8 @@
         "year": 2024,
         "featured": false,
         "description": "A salon website combining professional service presentation, online retail and mentorship offerings.",
-        "thumbnail": "images/projects-images/vivere-concept/thumbnail.webp",
-        "cover": "images/projects-images/vivere-concept/cover.webp",
+        "thumbnail": "images/projects-images/vivere-concept/vivere-concept.avif",
+        "cover": "images/projects-images/vivere-concept/vivere-concept.avif",
         "liveUrl": "https://vivereconcept.com",
         "role": "Web Developer",
         "services": [
@@ -477,7 +477,20 @@
         "solution": [
             "A responsive WordPress and WooCommerce website brings service information, product sales and mentorship content together."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/vivere-concept/vivere-concept-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/vivere-concept/vivere-concept-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/vivere-concept/vivere-concept-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -504,8 +517,8 @@
         "year": 2024,
         "featured": false,
         "description": "A professional cleaning company website focused on communicating services and strengthening its online presence.",
-        "thumbnail": "images/projects-images/the-dream-clean/thumbnail.webp",
-        "cover": "images/projects-images/the-dream-clean/cover.webp",
+        "thumbnail": "images/projects-images/the-dream-clean/the-dream-clean.avif",
+        "cover": "images/projects-images/the-dream-clean/the-dream-clean.avif",
         "liveUrl": "https://thedreamclean.ie/",
         "role": "Web Developer",
         "services": [
@@ -525,7 +538,20 @@
         "solution": [
             "A WordPress website with clear service content and intuitive navigation presents the business to prospective customers."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/the-dream-clean/the-dream-clean-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/the-dream-clean/the-dream-clean-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/the-dream-clean/the-dream-clean-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Digital",
@@ -542,14 +568,14 @@
         "sourceUrl": "https://williamcarvalhodev.com/project/the-dream-clean/"
     },
     {
-        "id": "easy-management",
-        "title": "Easy Management",
+        "id": "gestao-facil",
+        "title": "Gestão Fácil",
         "category": "Landing Page / Business Software",
         "year": 2024,
         "featured": false,
         "description": "A lead-focused landing page introducing integrated management software for micro and small businesses.",
-        "thumbnail": "images/projects-images/easy-management/thumbnail.webp",
-        "cover": "images/projects-images/easy-management/cover.webp",
+        "thumbnail": "images/projects-images/gestao-facil/gestao-facil.avif",
+        "cover": "images/projects-images/gestao-facil/gestao-facil.avif",
         "liveUrl": "https://gestaofacil.info/",
         "role": "Web Developer",
         "services": [
@@ -570,7 +596,20 @@
         "solution": [
             "A WordPress landing page presents the software and its value proposition with a focus on prospective customer interest."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/gestao-facil/gestao-facil-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/gestao-facil/gestao-facil-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/gestao-facil/gestao-facil-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Lead-focused",
@@ -593,8 +632,8 @@
         "year": 2024,
         "featured": false,
         "description": "An online jewelry store reflecting the brand’s visual identity and supporting convenient digital purchases.",
-        "thumbnail": "images/projects-images/crushing-jewelry/thumbnail.webp",
-        "cover": "images/projects-images/crushing-jewelry/cover.webp",
+        "thumbnail": "images/projects-images/crushing-jewelry/crushing-jewelry.avif",
+        "cover": "images/projects-images/crushing-jewelry/crushing-jewelry.avif",
         "liveUrl": "https://crushingjewelry.com",
         "role": "Web Developer",
         "services": [
@@ -616,7 +655,20 @@
         "solution": [
             "A WordPress and WooCommerce store combines product presentation, online payments and delivery options."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/crushing-jewelry/crushing-jewelry-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/crushing-jewelry/crushing-jewelry-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/crushing-jewelry/crushing-jewelry-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -639,8 +691,8 @@
         "year": 2024,
         "featured": false,
         "description": "A nutritional supplements store offering online product discovery, purchasing and delivery options.",
-        "thumbnail": "images/projects-images/base-nutrition/thumbnail.webp",
-        "cover": "images/projects-images/base-nutrition/cover.webp",
+        "thumbnail": "images/projects-images/base-nutrition/base-nutrition.avif",
+        "cover": "images/projects-images/base-nutrition/base-nutrition.avif",
         "liveUrl": "https://basenutrition.pt",
         "role": "Web Developer",
         "services": [
@@ -662,7 +714,20 @@
         "solution": [
             "A WordPress and WooCommerce implementation presents the product range and supports online purchasing, payment and delivery."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/base-nutrition/base-nutrition-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/base-nutrition/base-nutrition-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/base-nutrition/base-nutrition-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -685,8 +750,8 @@
         "year": 2021,
         "featured": false,
         "description": "A modern barbershop website with online appointment scheduling.",
-        "thumbnail": "images/projects-images/don-king-barbershop/thumbnail.webp",
-        "cover": "images/projects-images/don-king-barbershop/cover.webp",
+        "thumbnail": "images/projects-images/don-king-barbershop/don-king-barbershop.avif",
+        "cover": "images/projects-images/don-king-barbershop/don-king-barbershop.avif",
         "liveUrl": "https://www.donkingbarbershoop.com",
         "role": "Web Developer",
         "services": [
@@ -707,7 +772,20 @@
         "solution": [
             "A WordPress website integrates an online booking system in a modern and functional interface."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/don-king-barbershop/don-king-barbershop-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/don-king-barbershop/don-king-barbershop-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/don-king-barbershop/don-king-barbershop-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -730,8 +808,8 @@
         "year": 2022,
         "featured": false,
         "description": "A salon website presenting beauty services and offering convenient online booking.",
-        "thumbnail": "images/projects-images/instituto-renovar/thumbnail.webp",
-        "cover": "images/projects-images/instituto-renovar/cover.webp",
+        "thumbnail": "images/projects-images/instituto-renovar/instituto-renovar.avif",
+        "cover": "images/projects-images/instituto-renovar/instituto-renovar.avif",
         "liveUrl": "https://institutorenovar.es",
         "role": "Web Developer",
         "services": [
@@ -753,7 +831,20 @@
         "solution": [
             "A WordPress website combines clear service presentation, intuitive navigation and integrated booking."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/instituto-renovar/instituto-renovar-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/instituto-renovar/instituto-renovar-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/instituto-renovar/instituto-renovar-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -776,8 +867,8 @@
         "year": 2023,
         "featured": false,
         "description": "A corporate website communicating technology and online support services through a modern digital presence.",
-        "thumbnail": "images/projects-images/dbm-contact-center/thumbnail.webp",
-        "cover": "images/projects-images/dbm-contact-center/cover.webp",
+        "thumbnail": "images/projects-images/dbm-contact-center/dbm-contact-center.avif",
+        "cover": "images/projects-images/dbm-contact-center/dbm-contact-center.avif",
         "liveUrl": "https://dbm.com.br",
         "role": "Web Developer",
         "services": [
@@ -797,7 +888,20 @@
         "solution": [
             "A WordPress website organizes corporate service information and provides clear navigation."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/dbm-contact-center/dbm-contact-center-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/dbm-contact-center/dbm-contact-center-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/dbm-contact-center/dbm-contact-center-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Digital",
@@ -820,8 +924,8 @@
         "year": 2024,
         "featured": false,
         "description": "An online store for religious products with a brand-aligned shopping experience.",
-        "thumbnail": "images/projects-images/fatima-rosary/thumbnail.webp",
-        "cover": "images/projects-images/fatima-rosary/cover.webp",
+        "thumbnail": "images/projects-images/fatima-rosary/fatima-rosary.avif",
+        "cover": "images/projects-images/fatima-rosary/fatima-rosary.avif",
         "liveUrl": "https://fatimarosary.com",
         "role": "Web Developer",
         "services": [
@@ -843,7 +947,20 @@
         "solution": [
             "A WordPress and WooCommerce store presents the product catalogue and supports digital purchasing and delivery."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/fatima-rosary/fatima-rosary-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/fatima-rosary/fatima-rosary-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/fatima-rosary/fatima-rosary-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -866,8 +983,8 @@
         "year": 2024,
         "featured": false,
         "description": "An online store showcasing distinctive handmade products and supporting digital purchases.",
-        "thumbnail": "images/projects-images/mariana-masvidal/thumbnail.webp",
-        "cover": "images/projects-images/mariana-masvidal/cover.webp",
+        "thumbnail": "images/projects-images/mariana-masvidal/mariana-masvidal.avif",
+        "cover": "images/projects-images/mariana-masvidal/mariana-masvidal.avif",
         "liveUrl": "https://marianamasvidal.com",
         "role": "Web Developer",
         "services": [
@@ -889,7 +1006,20 @@
         "solution": [
             "A WordPress and WooCommerce store combines brand-led product presentation with payment and delivery options."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/mariana-masvidal/mariana-masvidal-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/mariana-masvidal/mariana-masvidal-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/mariana-masvidal/mariana-masvidal-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -909,11 +1039,11 @@
         "id": "wagasa-sushi-bar",
         "title": "Wagasa Sushi Bar",
         "category": "Business Website / Restaurant E-commerce",
-        "year": 2023,
+        "year": 2026,
         "featured": false,
         "description": "A sushi restaurant website combining brand presentation, online ordering and reservation access.",
-        "thumbnail": "images/projects-images/wagasa-sushi-bar/thumbnail.webp",
-        "cover": "images/projects-images/wagasa-sushi-bar/cover.webp",
+        "thumbnail": "images/projects-images/wagasa-sushi-bar/wagasa-sushi-bar.avif",
+        "cover": "images/projects-images/wagasa-sushi-bar/wagasa-sushi-bar.avif",
         "liveUrl": "https://wagasasushibar.com",
         "role": "Web Developer",
         "services": [
@@ -936,19 +1066,18 @@
         "solution": [
             "A WordPress and WooCommerce implementation integrates online ordering and delivery functionality alongside reservation access."
         ],
-        "gallery": [],
-        "results": [
+        "gallery": [
             {
-                "value": "Online",
-                "label": "Food ordering"
+                "src": "images/projects-images/wagasa-sushi-bar/wagasa-sushi-bar-laptop.avif",
+                "alt": "MBGlow Clinic website design"
             },
             {
-                "value": "Online",
-                "label": "Reservation access"
+                "src": "images/projects-images/wagasa-sushi-bar/wagasa-sushi-bar-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
             },
             {
-                "value": "Integrated",
-                "label": "Delivery system"
+                "src": "images/projects-images/wagasa-sushi-bar/wagasa-sushi-bar-mobile.avif",
+                "alt": "MBGlow Clinic website features"
             }
         ],
         "client": "Debora",
@@ -957,14 +1086,14 @@
         "sourceUrl": "https://williamcarvalhodev.com/project/wagasa-sushi-bar/"
     },
     {
-        "id": "focalizar-institute",
-        "title": "Focalizar Institute",
+        "id": "instituto-focalizar",
+        "title": "Instuto Focalizar",
         "category": "Business Website / Nonprofit",
         "year": 2022,
         "featured": false,
         "description": "An institutional nonprofit website presenting its mission and online mentoring services.",
-        "thumbnail": "images/projects-images/focalizar-institute/thumbnail.webp",
-        "cover": "images/projects-images/focalizar-institute/cover.webp",
+        "thumbnail": "images/projects-images/instituto-focalizar/instituto-focalizar.avif",
+        "cover": "images/projects-images/instituto-focalizar/instituto-focalizar.avif",
         "liveUrl": "http://institutofocalizar.com",
         "role": "Web Developer",
         "services": [
@@ -985,7 +1114,20 @@
         "solution": [
             "A WordPress website combines institutional content with information and access to online mentoring services."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/instituto-focalizar/instituto-focalizar-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/instituto-focalizar/instituto-focalizar-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/instituto-focalizar/instituto-focalizar-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -1002,14 +1144,14 @@
         "sourceUrl": "https://williamcarvalhodev.com/project/instituto-focalizar/"
     },
     {
-        "id": "love-at-your-door",
-        "title": "Love at Your Door",
+        "id": "o-amor-na-sua-porta",
+        "title": "O Amor na sua Porta",
         "category": "E-commerce / Personalized Products",
         "year": 2022,
         "featured": false,
         "description": "A personalized product store bringing its distinctive brand and custom offerings into an online shopping experience.",
-        "thumbnail": "images/projects-images/love-at-your-door/thumbnail.webp",
-        "cover": "images/projects-images/love-at-your-door/cover.webp",
+        "thumbnail": "images/projects-images/o-amor-na-sua-porta/o-amor-na-sua-porta.avif",
+        "cover": "images/projects-images/o-amor-na-sua-porta/o-amor-na-sua-porta.avif",
         "liveUrl": "https://oamornasuaporta.com",
         "role": "Web Developer",
         "services": [
@@ -1031,7 +1173,20 @@
         "solution": [
             "A WordPress and WooCommerce store presents products and supports online purchasing, payment and delivery."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/o-amor-na-sua-porta/o-amor-na-sua-porta-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/o-amor-na-sua-porta/o-amor-na-sua-porta-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/o-amor-na-sua-porta/o-amor-na-sua-porta-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -1054,8 +1209,8 @@
         "year": 2023,
         "featured": false,
         "description": "A barbershop website offering a modern interface and convenient online scheduling.",
-        "thumbnail": "images/projects-images/ninek-barbershop/thumbnail.webp",
-        "cover": "images/projects-images/ninek-barbershop/cover.webp",
+        "thumbnail": "images/projects-images/ninek-barbershop/ninek-barbershop.avif",
+        "cover": "images/projects-images/ninek-barbershop/ninek-barbershop.avif",
         "liveUrl": "https://ninekbarbershop.com",
         "role": "Web Developer",
         "services": [
@@ -1076,7 +1231,20 @@
         "solution": [
             "A WordPress website integrates an online booking system with intuitive navigation."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/ninek-barbershop/ninek-barbershop-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/ninek-barbershop/ninek-barbershop-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/ninek-barbershop/ninek-barbershop-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
@@ -1093,14 +1261,14 @@
         "sourceUrl": "https://williamcarvalhodev.com/project/ninek-barbershop/"
     },
     {
-        "id": "with-an-accent",
-        "title": "With an Accent",
+        "id": "com-sotaque",
+        "title": "Com Sotaque",
         "category": "E-commerce / Second-hand Retail",
         "year": 2022,
         "featured": false,
         "description": "A second-hand retail website promoting product reuse through a convenient online shopping experience.",
-        "thumbnail": "images/projects-images/with-an-accent/thumbnail.webp",
-        "cover": "images/projects-images/with-an-accent/cover.webp",
+        "thumbnail": "images/projects-images/com-sotaque/com-sotaque.avif",
+        "cover": "images/projects-images/com-sotaque/com-sotaque.avif",
         "liveUrl": "https://comsotaque.com",
         "role": "Web Developer",
         "services": [
@@ -1122,7 +1290,20 @@
         "solution": [
             "A WordPress and WooCommerce store reflects the brand’s visual identity and supports online payments and delivery."
         ],
-        "gallery": [],
+        "gallery": [
+            {
+                "src": "images/projects-images/com-sotaque/com-sotaque-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/com-sotaque/com-sotaque-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/com-sotaque/com-sotaque-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
         "results": [
             {
                 "value": "Online",
