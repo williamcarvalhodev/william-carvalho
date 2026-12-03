@@ -76,7 +76,7 @@
         ],
         "client": "Riversoft",
         "location": "Pouso Alegre, Brazil",
-        "completedDate": null,
+        "completedDate": "2026-11-10",
         "sourceUrl": "https://campanha.riversoft.com.br/"
     },
     {
@@ -1162,7 +1162,7 @@
         ],
         "client": "Debora",
         "location": "Seixal, Portugal",
-        "completedDate": "2023-03-20",
+        "completedDate": "2026-06-17",
         "sourceUrl": "https://williamcarvalhodev.com/project/wagasa-sushi-bar/"
     },
     {
@@ -1398,5 +1398,175 @@
         "location": "Porto, Portugal",
         "completedDate": "2022-08-26",
         "sourceUrl": "https://williamcarvalhodev.com/project/com-sotaque/"
+    },
+    {
+        "id": "click-and-clean-galway",
+        "title": "Click & Clean Galway",
+        "category": "Corporate Website / Professional Services",
+        "year": 2026,
+        "featured": false,
+        "description": "A modern corporate website for a professional cleaning company in Galway, featuring dynamic service pages, responsive layouts and an intuitive customer enquiry experience.",
+        "thumbnail": "images/projects-images/click-and-clean-galway/click-and-clean-galway.avif",
+        "cover": "images/projects-images/click-and-clean-galway/click-and-clean-galway.avif",
+        "liveUrl": "https://clickandcleangalway.ie/",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Responsive Development",
+            "Dynamic Service Pages",
+            "Custom Front-end Development",
+            "Contact Form Integration",
+            "WhatsApp Integration",
+            "Lead Generation Features",
+            "Content Management"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "HTML5",
+            "CSS3",
+            "JavaScript"
+        ],
+        "overview": [
+            "Click & Clean Galway is a professional cleaning company providing residential, commercial, construction and deep cleaning services across Galway City and County.",
+            "The project involved developing a modern corporate website that strengthens the company's digital presence and presents its cleaning solutions through a clear and professional visual experience.",
+            "The website features dedicated service pages, customer testimonials, work galleries, frequently asked questions and multiple contact options.",
+            "The platform was structured to help potential customers discover relevant services and easily request personalized cleaning quotations."
+        ],
+        "challenge": [
+            "Develop a professional digital presence that communicates reliability, quality and trust while presenting a diverse range of cleaning services.",
+            "Organize multiple service categories into a consistent and scalable website structure that makes information easy to find.",
+            "Create a straightforward customer journey from service discovery to quotation requests and direct communication.",
+            "Ensure a consistent responsive experience across desktop, tablet and mobile devices."
+        ],
+        "solution": [
+            "Developed a responsive WordPress website using Elementor, custom styling and reusable front-end components.",
+            "Structured dedicated service pages to showcase cleaning solutions, relevant information, work galleries and service-specific frequently asked questions.",
+            "Implemented customized service carousels and interactive FAQ layouts to improve content presentation and navigation.",
+            "Integrated a quotation request form with service selection, alongside direct WhatsApp and telephone contact options.",
+            "Created dedicated testimonial sections and service-area information to support customer confidence and local business visibility."
+        ],
+        "gallery": [
+            {
+                "src": "images/projects-images/click-and-clean-galway/click-and-clean-galway-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/click-and-clean-galway/click-and-clean-galway-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/click-and-clean-galway/click-and-clean-galway-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
+        "results": [
+            {
+                "value": "04",
+                "label": "Main Service Categories"
+            },
+            {
+                "value": "03",
+                "label": "Customer Contact Channels"
+            },
+            {
+                "value": "Dynamic",
+                "label": "Service Pages"
+            },
+            {
+                "value": "Custom",
+                "label": "Interactive Components"
+            }
+        ],
+        "client": "CCG Cleaning Services Ltd",
+        "location": "Galway, Ireland",
+        "completedDate": "2026-06-04",
+        "sourceUrl": "https://clickandcleangalway.ie/"
+    },
+    {
+        "id": "st-helens-bay-sauna",
+        "title": "St. Helen’s Bay Sauna",
+        "category": "Website / Wellness / Booking System",
+        "year": 2026,
+        "featured": false,
+        "description": "A premium wellness website featuring an integrated online booking system, gift card functionality and a seamless digital experience inspired by the Irish coastline.",
+        "thumbnail": "images/projects-images/st-helens-bay-sauna/st-helens-bay-sauna.avif",
+        "cover": "images/projects-images/st-helens-bay-sauna/st-helens-bay-sauna.avif",
+        "liveUrl": "https://sthelensbaysauna.com/",
+        "role": "Web Developer",
+        "services": [
+            "Website Development",
+            "Responsive Development",
+            "Online Booking System",
+            "E-commerce Integration",
+            "Custom Functionality Development",
+            "Gift Card System",
+            "Email Automation",
+            "Booking and Sales Reporting"
+        ],
+        "stack": [
+            "WordPress",
+            "Elementor",
+            "WooCommerce",
+            "LatePoint",
+            "HTML5",
+            "CSS3",
+            "JavaScript"
+        ],
+        "overview": [
+            "St. Helen’s Bay Sauna is a coastal wellness business located at St. Helen’s Bay Golf Resort in County Wexford, Ireland.",
+            "The project involved developing a premium digital platform that combines the visual identity of a coastal wellness experience with an integrated online reservation and purchasing system.",
+            "The website allows customers to explore sauna experiences, book individual or private sessions, discover multi-session packages and purchase gift cards.",
+            "The platform also supports business operations through customized email notifications, gift card management and administrative reporting."
+        ],
+        "challenge": [
+            "Create an elegant and intuitive digital experience that reflects the relaxing atmosphere and natural beauty of the coastal sauna.",
+            "Integrate multiple booking options into a clear customer journey while supporting both individual reservations and private group sessions.",
+            "Implement a flexible gift card system with configurable expiration periods and appropriate email notifications.",
+            "Simplify the management of bookings, purchases and customer communications for the business."
+        ],
+        "solution": [
+            "Developed a responsive WordPress website with a refined visual identity, combining coastal imagery, elegant typography and intuitive navigation.",
+            "Integrated LatePoint with WooCommerce to support the reservation and purchasing workflows.",
+            "Implemented customized gift card functionality with configurable validity periods of three, six, nine and twelve months.",
+            "Customized transactional email notifications to improve communication throughout the booking and purchasing process.",
+            "Developed administrative reporting functionality to support the management of bookings and sales."
+        ],
+        "gallery": [
+            {
+                "src": "images/projects-images/st-helens-bay-sauna/st-helens-bay-sauna-laptop.avif",
+                "alt": "MBGlow Clinic website design"
+            },
+            {
+                "src": "images/projects-images/st-helens-bay-sauna/st-helens-bay-sauna-tablet.avif",
+                "alt": "MBGlow Clinic mobile experience"
+            },
+            {
+                "src": "images/projects-images/st-helens-bay-sauna/st-helens-bay-sauna-mobile.avif",
+                "alt": "MBGlow Clinic website features"
+            }
+        ],
+        "results": [
+            {
+                "value": "04",
+                "label": "Service and Purchase Options"
+            },
+            {
+                "value": "24/7",
+                "label": "Online Booking Access"
+            },
+            {
+                "value": "Custom",
+                "label": "Gift Card System"
+            },
+            {
+                "value": "Automated",
+                "label": "Email Notifications"
+            }
+        ],
+        "client": "St. Helen’s Bay Sauna",
+        "location": "Wexford, Ireland",
+        "completedDate": "2026-06-30",
+        "sourceUrl": "https://sthelensbaysauna.com/"
     }
 ]
