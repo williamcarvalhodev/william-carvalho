@@ -192,7 +192,7 @@ body {
   font-family: var(--font-anton);
   font-size: clamp(64px, 6.2vw, 110px);
   font-weight: 300;
-  line-height: 0.88;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -347,7 +347,7 @@ body {
   font-family: var(--font-anton);
   font-size: 70px;
   font-weight: 300;
-  line-height: 0.9;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -545,9 +545,8 @@ body {
   margin: 0;
   font-family: var(--font-anton);
   font-size: 70px;
-  font-weight: 900;
-  line-height: 0.88;
-  letter-spacing: -0.035em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -630,9 +629,8 @@ body {
   margin: 0 0 18px;
   font-family: var(--font-anton);
   font-size: 30px;
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: -0.02em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
   transition: color 0.25s ease;
@@ -710,9 +708,8 @@ body {
   margin: 0;
   font-family: var(--font-anton);
   font-size: 70px;
-  font-weight: 900;
-  line-height: 0.9;
-  letter-spacing: -0.03em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -779,9 +776,8 @@ body {
   margin: 0 0 14px;
   font-family: var(--font-anton);
   font-size: 28px;
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: -0.02em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
   transition: color 0.25s ease;
@@ -955,9 +951,8 @@ body {
   margin: 0;
   font-family: var(--font-anton);
   font-size: 70px;
-  font-weight: 900;
-  line-height: 0.9;
-  letter-spacing: -0.035em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1000,8 +995,8 @@ body {
   margin: 0 0 8px;
   font-family: var(--font-anton);
   font-size: 22px;
-  font-weight: 900;
-  line-height: 1;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1056,8 +1051,8 @@ body {
   margin-bottom: 14px;
   font-family: var(--font-anton);
   font-size: 70px;
-  font-weight: 900;
-  line-height: 0.9;
+  font-weight: 300;
+  line-height: 0.98;
   color: var(--color-dark);
 }
 
@@ -1108,9 +1103,8 @@ body {
   margin: 0;
   font-family: var(--font-anton);
   font-size: 70px;
-  font-weight: 900;
-  line-height: 0.88;
-  letter-spacing: -0.035em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1163,8 +1157,8 @@ body {
   margin: 0 0 8px;
   font-family: var(--font-anton);
   font-size: 22px;
-  font-weight: 900;
-  line-height: 1;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1229,9 +1223,8 @@ body {
   margin: 0;
   font-family: var(--font-anton);
   font-size: 70px;
-  font-weight: 900;
-  line-height: 0.9;
-  letter-spacing: -0.035em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1270,8 +1263,8 @@ body {
   margin: 0 0 24px;
   font-family: var(--font-anton);
   font-size: 22px;
-  font-weight: 900;
-  line-height: 1.1;
+  font-weight: 300;
+  line-height: 0.98;
   min-height: 2.2em;
   text-transform: uppercase;
   color: var(--color-dark);
@@ -1434,9 +1427,8 @@ body {
   margin: 0 0 22px;
   font-family: var(--font-anton);
   font-size: 48px;
-  font-weight: 900;
-  line-height: 0.95;
-  letter-spacing: -0.03em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1575,9 +1567,8 @@ body {
   margin: 0;
   font-family: var(--font-anton);
   font-size: 75px;
-  font-weight: 900;
-  line-height: 0.88;
-  letter-spacing: -0.035em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1698,9 +1689,8 @@ body {
   margin: 0 0 24px;
   font-family: var(--font-anton);
   font-size: 36px;
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: -0.025em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1761,9 +1751,8 @@ body {
   margin: 0 0 24px;
   font-family: var(--font-anton);
   font-size: 36px;
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: -0.025em;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1956,8 +1945,8 @@ html:has(.project-lightbox[open]) {
   margin: 0;
   font-family: var(--font-anton);
   font-size: 36px;
-  font-weight: 900;
-  line-height: 1;
+  font-weight: 300;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -1987,8 +1976,8 @@ html:has(.project-lightbox[open]) {
   margin-bottom: 10px;
   font-family: var(--font-anton);
   font-size: 48px;
-  font-weight: 900;
-  line-height: 1;
+  font-weight: 300;
+  line-height: 0.98;
   color: var(--color-dark);
 }
 
@@ -2107,7 +2096,7 @@ html:has(.project-lightbox[open]) {
   font-family: var(--font-anton);
   font-size: clamp(72px, 7vw, 110px);
   font-weight: 300;
-  line-height: 0.88;
+  line-height: 0.98;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--color-dark);
@@ -2304,7 +2293,7 @@ html:has(.project-lightbox[open]) {
   font-family: var(--font-anton);
   font-size: 35px;
   font-weight: 300;
-  line-height: 0.92;
+  line-height: 0.98;
   text-transform: uppercase;
   color: var(--color-bg);
 }
