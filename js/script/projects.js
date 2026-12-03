@@ -13,8 +13,18 @@ async function fetchProjects() {
             `Failed to load projects: ${response.status}`
         );
     }
+    const projects = await response.json();
 
-    return await response.json();
+    /* Sort Projects — Newest to Oldest */
+    return projects.sort((a, b) => {
+        const dateA = new Date(
+            a.completedDate || `${a.year}-01-01`
+        ).getTime();
+        const dateB = new Date(
+            b.completedDate || `${b.year}-01-01`
+        ).getTime();
+        return dateB - dateA;
+    });
 }
 
 /* Render Featured Projects */
@@ -24,9 +34,9 @@ function renderFeaturedProjects(projects) {
     );
 
     if (!container) return;
-    const featuredProjects = projects
-        .filter(project => project.featured === true)
-        .slice(0, 3);
+
+    /* Select the 3 most recent projects */
+    const featuredProjects = projects.slice(0, 3);
 
     const cardClasses = [
         "project-card-large",
@@ -145,9 +155,6 @@ function renderAllProjects(projects, page = 1) {
         image.src = project.thumbnail;
         image.alt = project.title;
         image.loading = "lazy";
-        image.tabIndex = 0;
-        image.setAttribute("role", "button");
-        image.setAttribute("aria-label", `Enlarge ${image.alt}`);
 
         meta[0].textContent =
             `[${String(globalIndex + 1).padStart(2, "0")}]`;
@@ -474,19 +481,27 @@ function renderSingleProject(projects) {
     const gallerySection = document.querySelector(
         ".project-gallery"
     );
+
     const galleryGrid = document.querySelector(
         ".project-gallery-grid"
     );
 
     galleryGrid.replaceChildren();
+
     if (project.gallery?.length) {
         project.gallery.forEach(item => {
+
             const galleryItem = document.createElement("div");
             galleryItem.className = "project-gallery-item";
             const image = document.createElement("img");
             image.src = item.src;
             image.alt = item.alt || project.title;
             image.loading = "lazy";
+
+            /* Lightbox Accessibility */
+            image.tabIndex = 0;
+            image.setAttribute("role", "button");
+            image.setAttribute("aria-label", `Enlarge ${image.alt}`);
             galleryItem.appendChild(image);
             galleryGrid.appendChild(galleryItem);
         });
