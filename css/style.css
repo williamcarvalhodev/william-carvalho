@@ -1,11 +1,4 @@
-@font-face {
-  font-family: "Lovelo Black";
-  src: url("https://st0.dancf.com/csc/13/fonts/0/20170301-163814-2.woff") format("woff");
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Lekton:wght@400;700&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=Lekton:wght@400;700&display=swap");
 
 /* Base */
@@ -31,7 +24,7 @@ img {
 /* Variables */
 :root {
   /* Text */
-  --font-lovelo: "Lovelo", Arial, sans-serif;
+  --font-anton: "Anton", sans-serif;
   --font-lekton: "Lekton", monospace;
 
   /* Brand colors */
@@ -196,11 +189,10 @@ body {
 
 .hero-title {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: clamp(64px, 6.2vw, 110px);
-  font-weight: 900;
+  font-weight: 300;
   line-height: 0.88;
-  letter-spacing: -0.035em;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -352,11 +344,10 @@ body {
 .featured-projects-heading h2 {
   width: 100%;
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 70px;
-  font-weight: 900;
+  font-weight: 300;
   line-height: 0.9;
-  letter-spacing: -0.03em;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -473,9 +464,9 @@ body {
 
 .project-title {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: clamp(24px, 2vw, 34px);
-  font-weight: 900;
+  font-weight: 300;
   line-height: 1;
   text-transform: uppercase;
   color: var(--color-dark);
@@ -552,7 +543,7 @@ body {
 
 .services-intro-heading h2 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 70px;
   font-weight: 900;
   line-height: 0.88;
@@ -637,7 +628,7 @@ body {
 
 .services-core-content h3 {
   margin: 0 0 18px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 30px;
   font-weight: 900;
   line-height: 1;
@@ -717,7 +708,7 @@ body {
 
 .process-heading h2 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 70px;
   font-weight: 900;
   line-height: 0.9;
@@ -779,14 +770,14 @@ body {
 
 .process-number {
   color: var(--color-accent);
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 20px;
   font-weight: 900;
 }
 
 .process-content h3 {
   margin: 0 0 14px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 28px;
   font-weight: 900;
   line-height: 1;
@@ -962,7 +953,7 @@ body {
 
 .about-who-heading h2 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 70px;
   font-weight: 900;
   line-height: 0.9;
@@ -1007,7 +998,7 @@ body {
 
 .about-who-point h3 {
   margin: 0 0 8px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 22px;
   font-weight: 900;
   line-height: 1;
@@ -1063,7 +1054,7 @@ body {
 .about-number-item strong {
   display: block;
   margin-bottom: 14px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 70px;
   font-weight: 900;
   line-height: 0.9;
@@ -1115,7 +1106,7 @@ body {
 
 .about-journey-heading h2 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 70px;
   font-weight: 900;
   line-height: 0.88;
@@ -1170,7 +1161,7 @@ body {
 
 .journey-content h3 {
   margin: 0 0 8px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 22px;
   font-weight: 900;
   line-height: 1;
@@ -1236,7 +1227,7 @@ body {
 
 .about-skills-heading h2 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 70px;
   font-weight: 900;
   line-height: 0.9;
@@ -1277,7 +1268,7 @@ body {
 
 .skills-group h3 {
   margin: 0 0 24px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 22px;
   font-weight: 900;
   line-height: 1.1;
@@ -1441,7 +1432,7 @@ body {
 
 .project-showcase-content h2 {
   margin: 0 0 22px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 48px;
   font-weight: 900;
   line-height: 0.95;
@@ -1582,7 +1573,7 @@ body {
 
 .project-detail-heading h1 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 75px;
   font-weight: 900;
   line-height: 0.88;
@@ -1705,7 +1696,7 @@ body {
 
 .project-overview-content h2 {
   margin: 0 0 24px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 36px;
   font-weight: 900;
   line-height: 1;
@@ -1768,7 +1759,7 @@ body {
 
 .project-story-block h2 {
   margin: 0 0 24px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 36px;
   font-weight: 900;
   line-height: 1;
@@ -1963,7 +1954,7 @@ html:has(.project-lightbox[open]) {
 
 .project-results-heading h2 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 36px;
   font-weight: 900;
   line-height: 1;
@@ -1994,7 +1985,7 @@ html:has(.project-lightbox[open]) {
 .project-result-item strong {
   display: block;
   margin-bottom: 10px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 48px;
   font-weight: 900;
   line-height: 1;
@@ -2113,11 +2104,11 @@ html:has(.project-lightbox[open]) {
 
 .contact-hero-heading h1 {
   margin: 0;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: clamp(72px, 7vw, 110px);
-  font-weight: 900;
+  font-weight: 300;
   line-height: 0.88;
-  letter-spacing: -0.035em;
+  letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--color-dark);
 }
@@ -2310,11 +2301,10 @@ html:has(.project-lightbox[open]) {
 .services-final-cta-heading h2 {
   margin: 0;
   padding-top: 15px;
-  font-family: var(--font-lovelo);
+  font-family: var(--font-anton);
   font-size: 35px;
-  font-weight: 900;
+  font-weight: 300;
   line-height: 0.92;
-  letter-spacing: -0.025em;
   text-transform: uppercase;
   color: var(--color-bg);
 }
