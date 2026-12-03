@@ -190,7 +190,7 @@ body {
 .hero-title {
   margin: 0;
   font-family: var(--font-anton);
-  font-size: clamp(64px, 6.2vw, 110px);
+  font-size: clamp(84px, 7.7vw, 120px);
   font-weight: 300;
   line-height: 0.98;
   text-transform: uppercase;
@@ -1234,8 +1234,6 @@ body {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0;
-  border-top: 1px solid rgba(23, 23, 23, 0.16);
-  border-bottom: 1px solid rgba(23, 23, 23, 0.16);
 }
 
 .skills-group {
@@ -2525,6 +2523,10 @@ html:has(.project-lightbox[open]) {
     padding: 90px 50px;
   }
 
+  .hero-title {
+    font-size: clamp(74px, 6.9vw, 110px);
+  }
+
   /* Featured Project Section */
   .featured-projects {
     padding: 90px 50px;
@@ -2845,8 +2847,7 @@ html:has(.project-lightbox[open]) {
   }
 
   .hero-title {
-    font-size: clamp(52px, 6vw, 82px);
-    line-height: 0.9;
+    font-size: clamp(55px, 6.2vw, 110px);
   }
 
   .hero-description {
@@ -3829,7 +3830,6 @@ html:has(.project-lightbox[open]) {
 
   .hero-title {
     font-size: clamp(54px, 11vw, 86px);
-    line-height: 0.88;
   }
 
   .hero-description {
@@ -4711,8 +4711,6 @@ html:has(.project-lightbox[open]) {
 
   .hero-title {
     font-size: clamp(44px, 14vw, 64px);
-    line-height: 0.9;
-    letter-spacing: -0.03em;
   }
 
   .hero-description {
@@ -4953,28 +4951,18 @@ html:has(.project-lightbox[open]) {
     font-size: 45px;
   }
 
-  .about-skills-content {
-    grid-template-columns: 1fr;
-  }
-
-  .skills-group:nth-child(n) {
-    padding: 25px 0;
-    border: none;
-    border-bottom: 1px solid rgba(23, 23, 23, 0.16);
-  }
-
   .skills-group:last-child {
     border-bottom: 0;
   }
 
   .skills-group h3 {
-    font-size: 20px;
+    font-size: 16px;
     min-height: 0;
     margin-bottom: 18px;
   }
 
   .skills-group li {
-    font-size: 13px;
+    font-size: 11px;
     padding: 9px 0;
   }
 
